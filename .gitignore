@@ -1,0 +1,11 @@
+.jj/
+target/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.so
+*.dll
+*.dylib
+build/
+dist/
