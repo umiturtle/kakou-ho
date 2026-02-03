@@ -1,0 +1,15 @@
+# --- 電源回路 ---
+[circuit]
+capacitance = 0.0012      # [F] 実測値: 1200uF (公差-10%考慮)
+resistance_total = 1.35   # [Ω] 実測値: コイル+配線+ESR
+voltage_drop_scr = 1.8    # [V] サイリスタの電圧降下 (データシート)
+
+# --- コイル・鉄心 ---
+[coil]
+turns = 60                # [回] 5m制限のため
+inner_radius = 0.012      # [m] 鉄心半径 + 紙厚
+length = 0.030            # [m] 巻き幅
+
+[core]
+saturation_flux = 1.8     # [T] 鉄の飽和磁束密度
+fill_factor = 0.85        # [-] 占積率 (束ね線)

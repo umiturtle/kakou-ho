@@ -1,0 +1,53 @@
+{
+  "timestamp": "2026-02-01T15:01:31.967109",
+  "summary": {
+    "total": 50,
+    "passed": 50,
+    "failed": 0,
+    "success_rate": "100.00%"
+  },
+  "by_module": {
+    "model::aerodynamic::tests": {
+      "passed": 7,
+      "failed": 0,
+      "total": 7,
+      "rate": "100.00%"
+    },
+    "model::core::tests": {
+      "passed": 5,
+      "failed": 0,
+      "total": 5,
+      "rate": "100.00%"
+    },
+    "model::friction::tests": {
+      "passed": 7,
+      "failed": 0,
+      "total": 7,
+      "rate": "100.00%"
+    },
+    "physics::electromagnetics::tests": {
+      "passed": 7,
+      "failed": 0,
+      "total": 7,
+      "rate": "100.00%"
+    },
+    "physics::mechanics::tests": {
+      "passed": 8,
+      "failed": 0,
+      "total": 8,
+      "rate": "100.00%"
+    },
+    "physics::thermal::tests": {
+      "passed": 9,
+      "failed": 0,
+      "total": 9,
+      "rate": "100.00%"
+    },
+    "simulator_tests::integration_tests": {
+      "passed": 7,
+      "failed": 0,
+      "total": 7,
+      "rate": "100.00%"
+    }
+  }
+}
